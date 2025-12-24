@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: public-sans, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    margin-top: 15px;
+    height: 50px;
+    width: 100%;
+    gap: 200px;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-content {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    color: hsl(233, 8%, 62%);
+}
+
+.nav-button {
+    width: 175px;
+    height: 50px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    background-image: linear-gradient(to top, hsl(192, 69%, 51%), hsl(136, 64%, 51%));
+}
+
+.hero {
+    display: flex;
+    width: 300px;
+    margin-top: 10px;
+    align-items: center;
+    margin-left: 120px;
+
+}
+
+.idk {
+    flex-direction: column;
+    margin-top: 120px
+}
+
+.size {
+    width: 100px;
+}
+
+.hero-content {
+    width: 405px;
+    margin-top: 20px;
+    color: hsl(233, 8%, 62%);
+
+}
+
+.idk button {
+    margin-top: 20px
+}
+
+.idk h1 {
+    color: hsl(0, 0%, 30%);
+}
+
+.why-choose {
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    margin-left: 120px;
+}
+
+.why {
+    margin-top: 30px;
+    color: hsl(233, 8%, 62%);
+}
+
+.color {
+    background-color: hsl(0, 0%, 98%);
+}
+
+.icon{
+    margin-top: 50px;
+    margin-left: 120px;
+}
+
+.icons {
+    width: 250px;
+    margin-top: 20px;
+}
+
+.icon h3 {margin-top: 30px}
+.align {display: flex}
+
